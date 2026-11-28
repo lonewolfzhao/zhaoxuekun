@@ -26,23 +26,27 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- {name: xx|0291|puddincat07@Telegram, server: ssr2.762988.xyz, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: "", udp: true}
-- {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 机场推荐:dafei.de 美国 15_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
 - {name: _US_美国_IPV4 (2), server: 104.18.42.163, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
 - {name: "@DeltaKroneckerGithub_3021_IPV4", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-- {name: 机场推荐:dafei.de 美国 15_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 机场推荐:dafei.de 美国 26_IPV4, server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 日本_112810022, server: l3gzwx9-g05.jp06-jz-vm0.entry.fr0528.art, port: 28787, type: vmess, uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
 - {name: nl|3eaa|puddincat07@Telegram, server: 109.104.153.43, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: "", udp: true}
-- {name: "意大利 | ITA #7", server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "意大利 | ITA #2", server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719007 L0, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_102410007 L0, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "[www.v2nodes.com] ss-IT-1602... #1", server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719008 L0, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719003 L0, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719006 L0, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "[www.v2nodes.com] ss-IT-1602... #3", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "[www.v2nodes.com] ss-JP-1599...", server: 154.36.158.197, port: 8388, type: ss, cipher: aes-256-gcm, password: BeaUf9c0AEWH40Pu, udp: true}
+- {name: 日本 | JPN 7, server: l3gzwx9-g05.jp06-jz-vm0.entry.fr0528.art, port: 28787, type: vmess, uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
 - {name: 荷兰_110719004 L0, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: IT_3|2.2MB/s, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_110719003 L0, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_102410007 L0, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_110719007 L0, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_110719007 L0 2, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: "[www.v2nodes.com] ss-IT-1602... #1", server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: nl|f92b|puddincat07@Telegram, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_110719008 L0, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 美国_112810198 L0, server: 143.20.71.68, port: 28014, type: ss, cipher: chacha20-ietf-poly1305, password: abc62f00-95a8-4c2e-a85d-36a2cdc977da, udp: true}
+- {name: "[www.v2nodes.com] ss-IT-1602... #3", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_112514005 L0, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 伊朗_112810009, server: Ir.wbzo.ir, port: 2080, type: vmess, uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -55,23 +59,27 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - xx|0291|puddincat07@Telegram
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
       - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 15_IPV4
+      - 机场推荐:dafei.de 美国 26_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 日本_112810022
       - nl|3eaa|puddincat07@Telegram
-      - "意大利 | ITA #7"
-      - "意大利 | ITA #2"
-      - 荷兰_110719007 L0
-      - 荷兰_102410007 L0
-      - "[www.v2nodes.com] ss-IT-1602... #1"
-      - 荷兰_110719008 L0
-      - 荷兰_110719003 L0
-      - 荷兰_110719006 L0
-      - "[www.v2nodes.com] ss-IT-1602... #3"
-      - "[www.v2nodes.com] ss-JP-1599..."
+      - 日本 | JPN 7
       - 荷兰_110719004 L0
+      - IT_3|2.2MB/s
+      - 荷兰_110719003 L0
+      - 荷兰_102410007 L0
+      - 荷兰_110719007 L0
+      - 荷兰_110719007 L0 2
+      - "[www.v2nodes.com] ss-IT-1602... #1"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_110719008 L0
+      - 美国_112810198 L0
+      - "[www.v2nodes.com] ss-IT-1602... #3"
+      - 荷兰_112514005 L0
+      - 伊朗_112810009
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -83,46 +91,54 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - xx|0291|puddincat07@Telegram
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
       - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 15_IPV4
+      - 机场推荐:dafei.de 美国 26_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 日本_112810022
       - nl|3eaa|puddincat07@Telegram
-      - "意大利 | ITA #7"
-      - "意大利 | ITA #2"
-      - 荷兰_110719007 L0
-      - 荷兰_102410007 L0
-      - "[www.v2nodes.com] ss-IT-1602... #1"
-      - 荷兰_110719008 L0
-      - 荷兰_110719003 L0
-      - 荷兰_110719006 L0
-      - "[www.v2nodes.com] ss-IT-1602... #3"
-      - "[www.v2nodes.com] ss-JP-1599..."
+      - 日本 | JPN 7
       - 荷兰_110719004 L0
+      - IT_3|2.2MB/s
+      - 荷兰_110719003 L0
+      - 荷兰_102410007 L0
+      - 荷兰_110719007 L0
+      - 荷兰_110719007 L0 2
+      - "[www.v2nodes.com] ss-IT-1602... #1"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_110719008 L0
+      - 美国_112810198 L0
+      - "[www.v2nodes.com] ss-IT-1602... #3"
+      - 荷兰_112514005 L0
+      - 伊朗_112810009
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
-      - xx|0291|puddincat07@Telegram
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
       - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 15_IPV4
+      - 机场推荐:dafei.de 美国 26_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 日本_112810022
       - nl|3eaa|puddincat07@Telegram
-      - "意大利 | ITA #7"
-      - "意大利 | ITA #2"
-      - 荷兰_110719007 L0
-      - 荷兰_102410007 L0
-      - "[www.v2nodes.com] ss-IT-1602... #1"
-      - 荷兰_110719008 L0
-      - 荷兰_110719003 L0
-      - 荷兰_110719006 L0
-      - "[www.v2nodes.com] ss-IT-1602... #3"
-      - "[www.v2nodes.com] ss-JP-1599..."
+      - 日本 | JPN 7
       - 荷兰_110719004 L0
+      - IT_3|2.2MB/s
+      - 荷兰_110719003 L0
+      - 荷兰_102410007 L0
+      - 荷兰_110719007 L0
+      - 荷兰_110719007 L0 2
+      - "[www.v2nodes.com] ss-IT-1602... #1"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_110719008 L0
+      - 美国_112810198 L0
+      - "[www.v2nodes.com] ss-IT-1602... #3"
+      - 荷兰_112514005 L0
+      - 伊朗_112810009
   - name: 🐟 漏网之鱼
     type: select
     proxies:
@@ -147,7 +163,6 @@ rules:
   - DOMAIN-KEYWORD,guanggao,🛑 全球拦截
   - DOMAIN-KEYWORD,omgmta,🛑 全球拦截
   - DOMAIN-KEYWORD,omniture,🛑 全球拦截
-  - DOMAIN-KEYWORD,openx,🛑 全球拦截
   - DOMAIN-KEYWORD,partnerad,🛑 全球拦截
   - DOMAIN-KEYWORD,pingfore,🛑 全球拦截
   - DOMAIN-KEYWORD,socdm,🛑 全球拦截
@@ -459,7 +474,6 @@ rules:
   - DOMAIN-SUFFIX,switchadhub.com,🛑 全球拦截
   - DOMAIN-SUFFIX,sycbbs.com,🛑 全球拦截
   - DOMAIN-SUFFIX,synacast.com,🛑 全球拦截
-  - DOMAIN-SUFFIX,sysdig.com,🛑 全球拦截
   - DOMAIN-SUFFIX,talkingdata.com,🛑 全球拦截
   - DOMAIN-SUFFIX,talkingdata.net,🛑 全球拦截
   - DOMAIN-SUFFIX,tansuotv.com,🛑 全球拦截
@@ -656,6 +670,9 @@ rules:
   - DOMAIN-SUFFIX,nend.net,🛑 全球拦截
   - DOMAIN-SUFFIX,netshelter.net,🛑 全球拦截
   - DOMAIN-SUFFIX,nexage.com,🛑 全球拦截
+  - DOMAIN-SUFFIX,openx.net,🛑 全球拦截
+  - DOMAIN-SUFFIX,openxenterprise.com,🛑 全球拦截
+  - DOMAIN-SUFFIX,openxmarket.asia,🛑 全球拦截
   - DOMAIN-SUFFIX,owneriq.net,🛑 全球拦截
   - DOMAIN-SUFFIX,pixels.asia,🛑 全球拦截
   - DOMAIN-SUFFIX,plista.com,🛑 全球拦截
