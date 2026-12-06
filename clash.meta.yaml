@@ -26,48 +26,29 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
+- {name: nl|bc46|puddincat07@Telegram, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: FI_1|1.4MB/s, server: free3.familysharing.ir, port: 8880, type: vmess, uuid: daac0f43-53d2-e217-033e-3c31ac69a99c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/], headers: {Host: [www.tno.nl]}}, udp: true}
 - {name: 机场推荐:dafei.de 美国 15_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
 - {name: _US_美国_IPV4 (2), server: 104.18.42.163, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-- {name: "@DeltaKroneckerGithub_3021_IPV4", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
 - {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-- {name: JP-VMESS-20, server: hpzjntk-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-03, server: a57nbuk-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-23, server: apajbts-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-01, server: opzsqyk-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-13, server: a57nntk-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-19, server: h6znqyj-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: xx|0291|puddincat07@Telegram, server: ssr2.762988.xyz, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: "", udp: true}
-- {name: JP-VMESS-09, server: apanbtk-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-15, server: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: a3b5a6fc-0b92-3b66-beda-eb2a49361a21, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-14, server: h57jqtk-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-08, server: hpzsbts-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-12, server: hp7j5uj-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-26, server: ip7j5tj-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: "意大利 | ITA #4", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: JP-VMESS-06, server: i5zjqys-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: 荷兰_110719004 L0, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: IT_4|1.3MB/s, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 美国 | USA 16, server: 107.172.18.132, port: 52080, type: vmess, uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/3x]}, udp: true}
-- {name: 荷兰_112913005 L0, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: JP-VMESS-21, server: o67j5tk-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-25, server: hp715tj-g06.jp06-jz-vm0.entry.fr0528.art, port: 28788, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 荷兰_110719007 L0, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719007 L0 2, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_112913003 L0, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "意大利 | ITA #6", server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: "@DeltaKroneckerGithub_3021_IPV4", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: "意大利 | ITA #5", server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
 - {name: IT_2|2.1MB/s, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_112913005 L0, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: IT_4|1.3MB/s, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_110719004 L0, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
 - {name: 荷兰_112913004 L0, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: JP-VMESS-27, server: osas5yj-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: nl|bc46|puddincat07@Telegram, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 4FreeIran-0c9745fe9c, server: 85.155.226.232, port: 31, type: ss, cipher: chacha20-ietf-poly1305, password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ, udp: true}
-- {name: JP-VMESS-16, server: o5a1byj-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: JP-VMESS-17, server: h5ajntj-g06.jp05-h6-vm0.entry.fr0528.art, port: 46487, type: vmess, uuid: 72a52b12-fbd2-3fa3-9964-df23590dc0bb, alterId: 1, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
-- {name: 美国 | USA 4, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
-- {name: 4Kian-d6690e34be, server: 85.155.226.232, port: 33, type: ss, cipher: chacha20-ietf-poly1305, password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ, udp: true}
-- {name: US_3|1.7MB/s, server: 107.175.76.215, port: 1288, type: vmess, uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/QQqun-737805443], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
-- {name: 新加坡 | SGP 5, server: 89.125.70.116, port: 8388, type: ss, cipher: aes-256-gcm, password: rpSIZJOtJgx0qEQa, udp: true}
+- {name: "美国 | USA #4", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: nl|f92b|puddincat07@Telegram, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 荷兰_112913004 L0 2, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
 - {name: 美国 | USA 9, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
-- {name: 4Mohsen-74c3d98fd0, server: e1.cover20.ir, port: 51570, type: ss, cipher: chacha20-ietf-poly1305, password: K4H8rx5eo9XOYFuiMRSA9/MLDayzuogNZuuMNDSljV8=, udp: true}
+- {name: "美国 | USA #6", server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}, udp: true}
+- {name: 美国_1206064129 L0, server: 204.12.225.226, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}, udp: true}
+- {name: NL_7|4.5MB/s, server: 213.176.16.147, port: 1080, type: ss, cipher: chacha20-ietf-poly1305, password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz, udp: true}
+- {name: 4Kian-e3154202d2, server: 108.181.124.226, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: 6daLqV3AjUb3, udp: true}
+- {name: CA-SS-01, server: 212.193.6.205, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qXOkXQ1RuWoCcruQEaeJ9u, udp: true}
+- {name: GB-SS-01, server: 89.125.151.127, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: 2RXtncRmxOCPnNJvr9E2Ko, udp: true}
+- {name: 韩国 | KOR 2, server: 161.118.136.62, port: 23620, type: vmess, uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /}, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -80,48 +61,29 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
+      - nl|bc46|puddincat07@Telegram
+      - FI_1|1.4MB/s
       - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
-      - "@DeltaKroneckerGithub_3021_IPV4"
       - 机场推荐:dafei.de 美国 89_IPV4
-      - JP-VMESS-20
-      - JP-VMESS-03
-      - JP-VMESS-23
-      - JP-VMESS-01
-      - JP-VMESS-13
-      - JP-VMESS-19
-      - xx|0291|puddincat07@Telegram
-      - JP-VMESS-09
-      - JP-VMESS-15
-      - JP-VMESS-14
-      - JP-VMESS-08
-      - JP-VMESS-12
-      - JP-VMESS-26
-      - "意大利 | ITA #4"
-      - JP-VMESS-06
-      - 荷兰_110719004 L0
-      - IT_4|1.3MB/s
-      - 美国 | USA 16
-      - 荷兰_112913005 L0
-      - JP-VMESS-21
-      - JP-VMESS-25
-      - 荷兰_110719007 L0
-      - 荷兰_110719007 L0 2
-      - 荷兰_112913003 L0
-      - "意大利 | ITA #6"
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - "意大利 | ITA #5"
       - IT_2|2.1MB/s
+      - 荷兰_112913005 L0
+      - IT_4|1.3MB/s
+      - 荷兰_110719004 L0
       - 荷兰_112913004 L0
-      - JP-VMESS-27
-      - nl|bc46|puddincat07@Telegram
-      - 4FreeIran-0c9745fe9c
-      - JP-VMESS-16
-      - JP-VMESS-17
-      - 美国 | USA 4
-      - 4Kian-d6690e34be
-      - US_3|1.7MB/s
-      - 新加坡 | SGP 5
+      - "美国 | USA #4"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_112913004 L0 2
       - 美国 | USA 9
-      - 4Mohsen-74c3d98fd0
+      - "美国 | USA #6"
+      - 美国_1206064129 L0
+      - NL_7|4.5MB/s
+      - 4Kian-e3154202d2
+      - CA-SS-01
+      - GB-SS-01
+      - 韩国 | KOR 2
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -133,96 +95,58 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
+      - nl|bc46|puddincat07@Telegram
+      - FI_1|1.4MB/s
       - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
-      - "@DeltaKroneckerGithub_3021_IPV4"
       - 机场推荐:dafei.de 美国 89_IPV4
-      - JP-VMESS-20
-      - JP-VMESS-03
-      - JP-VMESS-23
-      - JP-VMESS-01
-      - JP-VMESS-13
-      - JP-VMESS-19
-      - xx|0291|puddincat07@Telegram
-      - JP-VMESS-09
-      - JP-VMESS-15
-      - JP-VMESS-14
-      - JP-VMESS-08
-      - JP-VMESS-12
-      - JP-VMESS-26
-      - "意大利 | ITA #4"
-      - JP-VMESS-06
-      - 荷兰_110719004 L0
-      - IT_4|1.3MB/s
-      - 美国 | USA 16
-      - 荷兰_112913005 L0
-      - JP-VMESS-21
-      - JP-VMESS-25
-      - 荷兰_110719007 L0
-      - 荷兰_110719007 L0 2
-      - 荷兰_112913003 L0
-      - "意大利 | ITA #6"
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - "意大利 | ITA #5"
       - IT_2|2.1MB/s
+      - 荷兰_112913005 L0
+      - IT_4|1.3MB/s
+      - 荷兰_110719004 L0
       - 荷兰_112913004 L0
-      - JP-VMESS-27
-      - nl|bc46|puddincat07@Telegram
-      - 4FreeIran-0c9745fe9c
-      - JP-VMESS-16
-      - JP-VMESS-17
-      - 美国 | USA 4
-      - 4Kian-d6690e34be
-      - US_3|1.7MB/s
-      - 新加坡 | SGP 5
+      - "美国 | USA #4"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_112913004 L0 2
       - 美国 | USA 9
-      - 4Mohsen-74c3d98fd0
+      - "美国 | USA #6"
+      - 美国_1206064129 L0
+      - NL_7|4.5MB/s
+      - 4Kian-e3154202d2
+      - CA-SS-01
+      - GB-SS-01
+      - 韩国 | KOR 2
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
+      - nl|bc46|puddincat07@Telegram
+      - FI_1|1.4MB/s
       - 机场推荐:dafei.de 美国 15_IPV4
       - _US_美国_IPV4 (2)
-      - "@DeltaKroneckerGithub_3021_IPV4"
       - 机场推荐:dafei.de 美国 89_IPV4
-      - JP-VMESS-20
-      - JP-VMESS-03
-      - JP-VMESS-23
-      - JP-VMESS-01
-      - JP-VMESS-13
-      - JP-VMESS-19
-      - xx|0291|puddincat07@Telegram
-      - JP-VMESS-09
-      - JP-VMESS-15
-      - JP-VMESS-14
-      - JP-VMESS-08
-      - JP-VMESS-12
-      - JP-VMESS-26
-      - "意大利 | ITA #4"
-      - JP-VMESS-06
-      - 荷兰_110719004 L0
-      - IT_4|1.3MB/s
-      - 美国 | USA 16
-      - 荷兰_112913005 L0
-      - JP-VMESS-21
-      - JP-VMESS-25
-      - 荷兰_110719007 L0
-      - 荷兰_110719007 L0 2
-      - 荷兰_112913003 L0
-      - "意大利 | ITA #6"
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - "意大利 | ITA #5"
       - IT_2|2.1MB/s
+      - 荷兰_112913005 L0
+      - IT_4|1.3MB/s
+      - 荷兰_110719004 L0
       - 荷兰_112913004 L0
-      - JP-VMESS-27
-      - nl|bc46|puddincat07@Telegram
-      - 4FreeIran-0c9745fe9c
-      - JP-VMESS-16
-      - JP-VMESS-17
-      - 美国 | USA 4
-      - 4Kian-d6690e34be
-      - US_3|1.7MB/s
-      - 新加坡 | SGP 5
+      - "美国 | USA #4"
+      - nl|f92b|puddincat07@Telegram
+      - 荷兰_112913004 L0 2
       - 美国 | USA 9
-      - 4Mohsen-74c3d98fd0
+      - "美国 | USA #6"
+      - 美国_1206064129 L0
+      - NL_7|4.5MB/s
+      - 4Kian-e3154202d2
+      - CA-SS-01
+      - GB-SS-01
+      - 韩国 | KOR 2
   - name: 🐟 漏网之鱼
     type: select
     proxies:
