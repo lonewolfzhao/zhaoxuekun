@@ -26,21 +26,17 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- {name: 美国_121515053, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: true, udp: true}
+- {name: "德国 | DEU #8", server: 82.153.62.171, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 德国 | DEU, server: 64.204.147.98, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: DE_13|1.3MB/s, server: 64.204.147.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 德国 | DEU 3, server: 64.204.147.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 德国 | DEU 5, server: 64.204.147.134, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
 - {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
 - {name: 机场推荐:dafei.de 美国 15_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-- {name: xx|0291|puddincat07@Telegram, server: ssr2.762988.xyz, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: "", udp: true}
-- {name: 荷兰_110719004 L0, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "[www.v2nodes.com] ss-IT-1619... #7", server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_121515004 L0, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_112913004 L0, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_121515007 L0, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_112913005 L0, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 乌克兰_121515028 L0, server: 45.152.167.40, port: 43, type: ss, cipher: chacha20-ietf-poly1305, password: fn4qmSkSUL64wA26yeKRaA, udp: true}
-- {name: "意大利 | ITA #4", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: 荷兰_110719007 L0, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: IT_2|2.1MB/s, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-- {name: "意大利 | ITA #6", server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: "德国 | DEU #15", server: 151.242.31.177, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 德国 | DEU 11, server: 151.242.31.125, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: DE_11|2.3MB/s, server: 136.176.124.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: _CN_中国_IPV4, server: 120.48.133.162, port: 10086, type: vmess, uuid: c2739007-0b45-4799-8c8f-63265965d926, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /}, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -53,21 +49,17 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 美国_121515053
+      - "德国 | DEU #8"
+      - 德国 | DEU
+      - DE_13|1.3MB/s
+      - 德国 | DEU 3
+      - 德国 | DEU 5
       - 机场推荐:dafei.de 美国 89_IPV4
       - 机场推荐:dafei.de 美国 15_IPV4
-      - xx|0291|puddincat07@Telegram
-      - 荷兰_110719004 L0
-      - "[www.v2nodes.com] ss-IT-1619... #7"
-      - 荷兰_121515004 L0
-      - 荷兰_112913004 L0
-      - 荷兰_121515007 L0
-      - 荷兰_112913005 L0
-      - 乌克兰_121515028 L0
-      - "意大利 | ITA #4"
-      - 荷兰_110719007 L0
-      - IT_2|2.1MB/s
-      - "意大利 | ITA #6"
+      - "德国 | DEU #15"
+      - 德国 | DEU 11
+      - DE_11|2.3MB/s
+      - _CN_中国_IPV4
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -79,42 +71,34 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 美国_121515053
+      - "德国 | DEU #8"
+      - 德国 | DEU
+      - DE_13|1.3MB/s
+      - 德国 | DEU 3
+      - 德国 | DEU 5
       - 机场推荐:dafei.de 美国 89_IPV4
       - 机场推荐:dafei.de 美国 15_IPV4
-      - xx|0291|puddincat07@Telegram
-      - 荷兰_110719004 L0
-      - "[www.v2nodes.com] ss-IT-1619... #7"
-      - 荷兰_121515004 L0
-      - 荷兰_112913004 L0
-      - 荷兰_121515007 L0
-      - 荷兰_112913005 L0
-      - 乌克兰_121515028 L0
-      - "意大利 | ITA #4"
-      - 荷兰_110719007 L0
-      - IT_2|2.1MB/s
-      - "意大利 | ITA #6"
+      - "德国 | DEU #15"
+      - 德国 | DEU 11
+      - DE_11|2.3MB/s
+      - _CN_中国_IPV4
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
-      - 美国_121515053
+      - "德国 | DEU #8"
+      - 德国 | DEU
+      - DE_13|1.3MB/s
+      - 德国 | DEU 3
+      - 德国 | DEU 5
       - 机场推荐:dafei.de 美国 89_IPV4
       - 机场推荐:dafei.de 美国 15_IPV4
-      - xx|0291|puddincat07@Telegram
-      - 荷兰_110719004 L0
-      - "[www.v2nodes.com] ss-IT-1619... #7"
-      - 荷兰_121515004 L0
-      - 荷兰_112913004 L0
-      - 荷兰_121515007 L0
-      - 荷兰_112913005 L0
-      - 乌克兰_121515028 L0
-      - "意大利 | ITA #4"
-      - 荷兰_110719007 L0
-      - IT_2|2.1MB/s
-      - "意大利 | ITA #6"
+      - "德国 | DEU #15"
+      - 德国 | DEU 11
+      - DE_11|2.3MB/s
+      - _CN_中国_IPV4
   - name: 🐟 漏网之鱼
     type: select
     proxies:
