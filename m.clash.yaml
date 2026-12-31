@@ -4,7 +4,7 @@ mode: Rule
 log-level: info
 external-controller: :50000
 proxies:
-  - {name: 香港_123012004, server: vpn.ruby-chatgpt.cn, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: FZh5icSzB5JbuesNccpBP7LL, udp: true}
+  - {name: NL_3|2.8MB/s, server: a-3f5364904830.cuivert.ir, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -17,7 +17,7 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 香港_123012004
+      - NL_3|2.8MB/s
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -29,14 +29,14 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 香港_123012004
+      - NL_3|2.8MB/s
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
-      - 香港_123012004
+      - NL_3|2.8MB/s
   - name: 🐟 漏网之鱼
     type: select
     proxies:
