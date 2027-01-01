@@ -4,7 +4,7 @@ mode: Rule
 log-level: info
 external-controller: :50000
 proxies:
-  - {name: 西班牙 | ESP, server: 151.247.78.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+  - {name: US_27|4.0MB/s, server: 216.167.38.175, port: 443, type: trojan, password: dc59711e-f5c9-4c4f-a5e7-502a0c785561, sni: 216-167-38-175.sslip.io, skip-cert-verify: true, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -17,7 +17,7 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 西班牙 | ESP
+      - US_27|4.0MB/s
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -29,14 +29,14 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - 西班牙 | ESP
+      - US_27|4.0MB/s
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
-      - 西班牙 | ESP
+      - US_27|4.0MB/s
   - name: 🐟 漏网之鱼
     type: select
     proxies:
