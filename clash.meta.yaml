@@ -26,17 +26,20 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- {name: "德国 | DEU #8", server: 82.153.62.171, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 德国 | DEU, server: 64.204.147.98, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: DE_13|1.3MB/s, server: 64.204.147.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 德国 | DEU 3, server: 64.204.147.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 德国 | DEU 5, server: 64.204.147.134, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 西班牙 | ESP, server: 151.247.78.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 法国 | FRA 4, server: 79.127.134.243, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+- {name: 4Kian-150d8d480c, server: 20.234.5.213, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: Nbv46zeuryMQmNoS, udp: true}
+- {name: 日本 | JPN 3, server: 47.103.146.126, port: 7360, type: ss, cipher: aes-128-gcm, password: hujqk3mw215gsiodv849, udp: true}
+- {name: 美国 | USA 11, server: 38.91.100.217, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
 - {name: 机场推荐:dafei.de 美国 15_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
-- {name: "德国 | DEU #15", server: 151.242.31.177, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: 德国 | DEU 11, server: 151.242.31.125, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
-- {name: DE_11|2.3MB/s, server: 136.176.124.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: 法国 | FRA, server: 38.109.228.106, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
 - {name: _CN_中国_IPV4, server: 120.48.133.162, port: 10086, type: vmess, uuid: c2739007-0b45-4799-8c8f-63265965d926, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /}, udp: true}
+- {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true}
+- {name: 法国 | FRA 2, server: 79.127.134.243, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: US_27|4.0MB/s, server: 216.167.38.175, port: 443, type: trojan, password: dc59711e-f5c9-4c4f-a5e7-502a0c785561, sni: 216-167-38-175.sslip.io, skip-cert-verify: true, udp: true}
+- {name: NL_1|1.3MB/s, server: 95.155.131.132, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, udp: true}
+- {name: CF中转_010105003 L0, server: 188.114.99.137, port: 80, type: vmess, uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /ws, headers: {Host: vmess.lbw666.dpdns.org}}, udp: true}
+- {name: _CN_中国_IPV4 2, server: 120.48.133.162, port: 10086, type: vmess, uuid: c2739007-0b45-4799-8c8f-63265965d926, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /}, udp: true}
 proxy-groups:
   - name: 🛑 全球拦截
     type: select
@@ -49,17 +52,20 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - "德国 | DEU #8"
-      - 德国 | DEU
-      - DE_13|1.3MB/s
-      - 德国 | DEU 3
-      - 德国 | DEU 5
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 西班牙 | ESP
+      - 法国 | FRA 4
+      - 4Kian-150d8d480c
+      - 日本 | JPN 3
+      - 美国 | USA 11
       - 机场推荐:dafei.de 美国 15_IPV4
-      - "德国 | DEU #15"
-      - 德国 | DEU 11
-      - DE_11|2.3MB/s
+      - 法国 | FRA
       - _CN_中国_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 法国 | FRA 2
+      - US_27|4.0MB/s
+      - NL_1|1.3MB/s
+      - CF中转_010105003 L0
+      - _CN_中国_IPV4 2
   - name: 🔰 节点选择
     type: select
     proxies:
@@ -71,34 +77,40 @@ proxy-groups:
     url: https://www.xvideos.com
     interval: 10
     proxies:
-      - "德国 | DEU #8"
-      - 德国 | DEU
-      - DE_13|1.3MB/s
-      - 德国 | DEU 3
-      - 德国 | DEU 5
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 西班牙 | ESP
+      - 法国 | FRA 4
+      - 4Kian-150d8d480c
+      - 日本 | JPN 3
+      - 美国 | USA 11
       - 机场推荐:dafei.de 美国 15_IPV4
-      - "德国 | DEU #15"
-      - 德国 | DEU 11
-      - DE_11|2.3MB/s
+      - 法国 | FRA
       - _CN_中国_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 法国 | FRA 2
+      - US_27|4.0MB/s
+      - NL_1|1.3MB/s
+      - CF中转_010105003 L0
+      - _CN_中国_IPV4 2
   - name: ♻️ 可能受限
     type: load-balance
     strategy: consistent-hashing
     url: https://www.youtube.com
     interval: 10
     proxies:
-      - "德国 | DEU #8"
-      - 德国 | DEU
-      - DE_13|1.3MB/s
-      - 德国 | DEU 3
-      - 德国 | DEU 5
-      - 机场推荐:dafei.de 美国 89_IPV4
+      - 西班牙 | ESP
+      - 法国 | FRA 4
+      - 4Kian-150d8d480c
+      - 日本 | JPN 3
+      - 美国 | USA 11
       - 机场推荐:dafei.de 美国 15_IPV4
-      - "德国 | DEU #15"
-      - 德国 | DEU 11
-      - DE_11|2.3MB/s
+      - 法国 | FRA
       - _CN_中国_IPV4
+      - 机场推荐:dafei.de 美国 89_IPV4
+      - 法国 | FRA 2
+      - US_27|4.0MB/s
+      - NL_1|1.3MB/s
+      - CF中转_010105003 L0
+      - _CN_中国_IPV4 2
   - name: 🐟 漏网之鱼
     type: select
     proxies:
